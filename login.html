@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Login Page</title> 
+    <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #eaeaea;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-image: url("download\ \(6\).jpg");
+        background-size: cover;
+    }
+    .big-box {
+        width: 380px;
+        background: #dcd1d1;
+        padding: 50px;
+        border-radius: 12px;
+        box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+        text-align: center;
+        border: #aaa;
+    }
+h1{
+      font-family: cursive;
+      color:white;
+      padding:20px;
+      text-align:center;
+      font-size: 60px;}
+    h2 {
+        margin-bottom: 20px;
+        
+        font-size: 50px;
+        color: aqua;
+    }
+    label {
+        display: block;
+        text-align: left;
+        margin-top: 10px;
+        font-size: 20px;
+        font-style: ;
+        color: #f9f7f7;
+    }
+    input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #aaa;
+    }
+    button {
+        width: 102.95%;
+        margin-top: 30px;
+        padding: 10px;
+        border: none;
+        background: #38fc27;
+        color: white;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #45a049;
+    }
+</style>
+
+</head>
+
+<body>
+
+    <div class="login-container">
+       <marquee><h1> welcome to our photoshoot </h1></marquee>    <h1> photographer Portfolio </h1>
+        <h2>Login </h2>
+
+        <form id="loginForm">
+            <label for="name">Name :</label>
+            <input type="text" id="name" placeholder="Enter your Name" required>
+
+            <label for="password">Password :</label>
+            <input type="password" id="password" placeholder="Enter Your Possword" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+    <script>
+        const form = document.getElementById("loginForm");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault(); 
+
+            const name = document.getElementById("name").value.trim();
+            const password = document.getElementById("password").value.trim();
+            if (name !== "" && password !== "") {
+                localStorage.setItem("userName", name);
+        
+                window.location.href = "g.html";
+            } else {
+                alert("Please enter your name and possword");
+            }
+        });
+    </script>
+
+</body>
+</html>
